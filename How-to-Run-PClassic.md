@@ -3,7 +3,7 @@ This page is meant to serve as a manual for how to run PClassic.
 ## Timeline
 This timeline gives an overview of things to do. It's a little on the idealist side of how things generally work out, but attempting to follow to this timeline will work with some slip room.
 
-### 3+ months
+#### 3+ months
 - Decide date
 - Update website with interest form
 - Send out an early wave of emails
@@ -13,14 +13,14 @@ This timeline gives an overview of things to do. It's a little on the idealist s
 - Recruit people for organizing team, if necessary (do this at least once a year)
 - Decide a problem theme & start coming up with problem ideas
 
-### 2 months
+#### 2 months
 - Open registration for schools, send email
 - Find people to give tech talks
 - Start getting serious about problemwriting, start weekly meetings (if not already)
 - Contact CETS to get a guest wifi code and guest computer logins
 - Set up meeting with EOS to go over logistics and get table rentals, power cords, etc sorted
 
-### 1 month
+#### 1 month
 - Recruit DP/CIS community minions to help out on the day of
 - Find someone to take pictures on the day of
 - Set up/test submission system
@@ -28,26 +28,26 @@ This timeline gives an overview of things to do. It's a little on the idealist s
 - Order tshirts (BellyAcres)
 - Start writing solutions to problems
 
-### 2 weeks 
+#### 2 weeks 
 - Send another reminder email and then close registration
 - Have first draft of all problems written up, continue revising
 - Focus hard on writing solutions of all problems
 - Get ahold of Laura for the pizza order (as per Dining Philosophers protocol)
 
-### 1 week
+#### 1 week
 - Have all problems written and finalized
 - Run test-solving session to validate questions and get feedback
 - Go buy snacks for concessions (BJs)
 - Call Dunkin Donuts and tell them we'll need a bunch of donuts
 - Pick up trophies
 
-### 3 days
+#### 3 days
 - Finish all problem solutions
 - Final revisions of problems
 - Final setup of submission system
 - Make day-of info sheet
 
-### Day/Night before
+#### Day/Night before
 - Print problems and day-of info sheets
 - Print some extra waivers - a few people always show up without them
 - Work party in 612/Raisler/etc
@@ -58,12 +58,12 @@ This timeline gives an overview of things to do. It's a little on the idealist s
 - Set up tables for checkin, tshirt sales, etc
 - Package final downloads - stubs/sample test data/problem document
 
-### Morning of
+#### Morning of
 - Get donuts from Dunkin (go in ahead of time and tell them you need a bunch then go pick them up later)
 - Hang signs (like on poles and outside walls and stuff) to direct people toward the entrance
 - Start manning the registration and t-shirt/concessions sales tables
 
-### Afterwards
+#### Afterwards
 - Send followup email to attending coaches/chaperones
     - Solutions and test cases
     - Feedback form
@@ -105,7 +105,7 @@ We have tech talks before the competition starts. We've been running two simulta
 
 - Fall 2013: Clara Wu on building a personal website, Vivian Huang on Android
 - Spring 2014: Rajiv Gandhi on algorithms, Ian Sibner on JS
-- Fall 2014: Rajiv Gandhi on algorithms, Microsoft dev rep on cloud tech
+- Fall 2014: Rajiv Gandhi on algorithms, Microsoft dev rep on butt tech
 - Spring 2015: Rajiv Gandhi on algorithms, Ishaan Gulrajani on artificial intelligence
 
 The purpose of these talks is two-fold:
